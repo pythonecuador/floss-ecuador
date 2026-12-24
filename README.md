@@ -62,6 +62,10 @@ Algunos proyectos tienen un emoji que indica su estado actual:
 - [fzf-checkout.vim](https://github.com/stsewd/fzf-checkout.vim/) - Plugin de Vim/Neovim para gestionar los branches y tag de Git con fzf.
 - [spofity.nvim](https://github.com/stsewd/spotify.nvim/) - Integración de Spotify para Neovim.
 
+### Educación
+
+- [simulador-uas-ecuador](https://github.com/jjsoftwarecreations/simulador-uas-ecuador) - Simulador del examen teórico de piloto a distancia (drones) en Ecuador: 432 preguntas explicadas, repaso espaciado y simulacros con tiempo. Web y Android, sin cuentas ni internet.
+
 ### Facturación
 
 - [open-factura](https://github.com/miguelangarano/open-factura/) - Facturación electrónica para Ecuador compatible con la ficha técnica para comprobantes electrónicos emitido por el SRI.

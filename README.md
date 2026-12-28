@@ -66,6 +66,7 @@ Algunos proyectos tienen un emoji que indica su estado actual:
 
 - [open-factura](https://github.com/miguelangarano/open-factura/) - Facturación electrónica para Ecuador compatible con la ficha técnica para comprobantes electrónicos emitido por el SRI.
 - [ec-sri-invoice-signer](https://github.com/bryancalisto/ec-sri-invoice-signer) - Paquete de TypeScript para firmar comprobantes electrónicos del SRI. Publicado en [npm](https://www.npmjs.com/package/ec-sri-invoice-signer).
+- [firma-sri](https://github.com/fiscalbase/firma-sri) - Firma y verifica comprobantes electrónicos del SRI con un certificado .p12 (XAdES-BES). TypeScript. Publicado en [npm](https://www.npmjs.com/package/firma-sri).
 
 ### Firma electrónica
 
@@ -96,6 +97,7 @@ Algunos proyectos tienen un emoji que indica su estado actual:
 ### Utilidades
 
 - [ieee-pandoc-template](https://github.com/stsewd/ieee-pandoc-template) - Template del formato IEEE para pandoc.
+- [validator-ec](https://github.com/fiscalbase/validator-ec) - Valida cédulas, RUC y códigos postales ecuatorianos con las reglas que publica el SRI. TypeScript, sin dependencias. Publicado en [npm](https://www.npmjs.com/package/validator-ec).
 
 ### Video juegos
 

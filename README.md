@@ -84,6 +84,10 @@ Algunos proyectos tienen un emoji que indica su estado actual:
 
 [Categoría vacía]
 
+### Leyes
+
+- [nelbonjuridico](https://github.com/nelsonh361-cyber/nelbonjuridico) - 🚧 Seguimiento de reformas a las leyes del Ecuador desde el Registro Oficial, con el historial de cada artículo en JSON. Python y JavaScript.
+
 ### Odoo
 
 - [Localizacion Ecuatoriana OCA](https://github.com/OCA/l10n-ecuador) - Localizacion Ecuatoriana para Odoo Comunity V15(Facturas, NC, ND, Guias de remision, Retenciones). Repositorio Oficial para OCA, con funcionalidades estables.
